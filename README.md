@@ -2,8 +2,6 @@
 # TryHackMe — Pre Security Learning Journey
 
 ![Platform](https://img.shields.io/badge/Platform-TryHackMe-red)
-![Learning Path](https://img.shields.io/badge/Path-Pre%20Security-blue)
-
 
 > Understanding how systems work before learning how to secure them.
 
